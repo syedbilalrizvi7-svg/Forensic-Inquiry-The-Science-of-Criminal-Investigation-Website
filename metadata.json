@@ -1,0 +1,8 @@
+{
+  "name": "Remix Forensic Inquiry: The Science of Criminal Investigation",
+  "description": "An undergraduate interdisciplinary digital learning environment for EDUC-240 combining forensic science, psychology, social studies, and law across a 4–5 week curriculum.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
